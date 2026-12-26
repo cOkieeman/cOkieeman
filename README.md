@@ -17,7 +17,8 @@
 
 <details>
   <summary>其他项目</summary>
-  <p><a href="https://github.com/cOkieeman/soda-storyboard">漫画分镜</a> · <a href="https://github.com/cOkieeman/soda-mv-workflow">角色 MV</a> · <a href="https://github.com/cOkieeman/ComfyUI-Starcut-H3">星轨 H3</a> · <a href="https://github.com/cOkieeman/character-lora-studio">角色 LoRA</a> · <a href="https://github.com/cOkieeman?tab=repositories">全部仓库</a></p>
+  <p>按项目找仓库　<a href="https://github.com/cOkieeman?tab=repositories&amp;q=topic%3Asilent-snow&amp;type=&amp;language=&amp;sort=name">雪落无声</a> · <a href="https://github.com/cOkieeman?tab=repositories&amp;q=topic%3Aimage-prompt&amp;type=&amp;language=&amp;sort=name">提示词工具</a> · <a href="https://github.com/cOkieeman?tab=repositories&amp;q=topic%3Afantareal&amp;type=&amp;language=&amp;sort=name">Fantareal</a> · <a href="https://github.com/cOkieeman?tab=repositories&amp;q=topic%3Amanga&amp;type=&amp;language=&amp;sort=name">漫画分镜</a> · <a href="https://github.com/cOkieeman?tab=repositories&amp;q=topic%3Aminimax-h3&amp;type=&amp;language=&amp;sort=name">H3 视频</a></p>
+  <p>直接打开　<a href="https://github.com/cOkieeman/soda-storyboard">分镜编辑器</a> · <a href="https://github.com/cOkieeman/soda-mv-workflow">角色 MV</a> · <a href="https://github.com/cOkieeman/ComfyUI-Starcut-H3">星轨 H3</a> · <a href="https://github.com/cOkieeman/character-lora-studio">角色 LoRA</a> · <a href="https://github.com/cOkieeman?tab=repositories">全部仓库</a></p>
 </details>
 
 <!--
